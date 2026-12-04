@@ -7,7 +7,7 @@ description: Política de privacidade do app Motiva para iOS.
 
 [English](en.html)
 
-**Vigência:** 2026-12-03
+**Vigência:** 2026-12-04
 
 O Motiva mostra uma frase por dia, no app e no widget. Esta política explica o
 que fica no seu iPhone, o que sai dele e para quê.
@@ -48,8 +48,10 @@ avisos são agendados no próprio iPhone, sem passar por um servidor.
   o erro, o modelo do aparelho, a versão do iOS e um identificador de instalação
   gerado pelo app. Usamos para encontrar e corrigir o erro.
 - **Firebase Analytics** (Google): coleta dados de uso agregados, como quantas
-  vezes o app é aberto e quais telas são vistas, com o mesmo identificador de
-  instalação e informações gerais do aparelho.
+  vezes o app é aberto, quais telas são vistas e as compras feitas no app, com
+  o mesmo identificador de instalação e informações gerais do aparelho. O
+  Google também deduz uma localização aproximada, como o país e a cidade, a
+  partir do endereço IP. O app não usa os Serviços de Localização do iPhone.
 - **RevenueCat**: recebe o identificador de compras e o status da sua
   assinatura. Veja *Compras*.
 
