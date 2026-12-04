@@ -34,6 +34,17 @@ Motiva Premium, ela muda sozinha à meia-noite.
 No Motiva Premium, toque e segure o widget e escolha Editar Widget. No plano
 gratuito, o tema é sorteado a cada dia.
 
+## Lembrete
+
+**Como ligo, desligo ou mudo a hora do lembrete?**
+Nos Ajustes do Motiva, em Lembrete. O aviso chega uma vez por dia, na hora que
+você escolher.
+
+**Liguei o lembrete, mas ele não chega.**
+Confira se as notificações do Motiva estão permitidas em Ajustes › Notificações
+› Motiva, no iPhone. Os avisos ficam agendados para os próximos 10 dias e se
+renovam cada vez que você abre o app.
+
 ## Assinatura
 
 **Como assino o Motiva Premium?**

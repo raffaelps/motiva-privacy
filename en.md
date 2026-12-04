@@ -23,13 +23,17 @@ These stay on the device, shared only between the app and its own widget:
 
 - the themes and reading style you picked, and the app icon;
 - your favorite quotes and the history of quotes already shown;
-- the quotes downloaded for the next few days, so the app works offline.
+- the quotes downloaded for the next few days, so the app works offline;
+- whether the daily reminder is on, and its time.
 
 None of it is sent to a server of ours.
 
 Listening to a quote uses iOS's own voice, on the device. The image for sharing
 is also made on the device. If you choose to save it, iOS asks for permission to
 add the image to your Photos. The app does not read your photos.
+
+The daily reminder is optional and only works if you allow notifications. The
+reminders are scheduled on the iPhone itself, without going through a server.
 
 ## What does leave the device
 

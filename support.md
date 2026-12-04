@@ -33,6 +33,17 @@ Motiva Premium, it changes on its own at midnight.
 With Motiva Premium, touch and hold the widget and choose Edit Widget. On the
 free plan, the theme is picked at random each day.
 
+## Reminder
+
+**How do I turn the reminder on or off, or change its time?**
+In Motiva's Settings, under Reminder. It arrives once a day, at the time you
+choose.
+
+**I turned the reminder on, but it doesn't arrive.**
+Check that notifications are allowed for Motiva in Settings › Notifications ›
+Motiva on your iPhone. Reminders are scheduled for the next 10 days and renew
+each time you open the app.
+
 ## Subscription
 
 **How do I subscribe to Motiva Premium?**

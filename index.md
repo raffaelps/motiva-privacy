@@ -23,13 +23,17 @@ Ficam só no aparelho, compartilhados apenas entre o app e o widget dele:
 
 - os temas e o estilo de leitura que você escolheu e o ícone do app;
 - as frases favoritas e o histórico das frases já mostradas;
-- as frases baixadas para os próximos dias, que permitem usar o app sem internet.
+- as frases baixadas para os próximos dias, que permitem usar o app sem internet;
+- se o lembrete diário está ligado e a hora dele.
 
 Nada disso vai para um servidor nosso.
 
 Ouvir a frase usa a voz do próprio iOS, no aparelho. A imagem para compartilhar
 também é gerada no aparelho. Se você escolher salvá-la, o iOS pede permissão
 para adicionar a imagem às suas Fotos. O app não lê as suas fotos.
+
+O lembrete diário é opcional e só funciona se você permitir as notificações. Os
+avisos são agendados no próprio iPhone, sem passar por um servidor.
 
 ## O que sai do aparelho
 
